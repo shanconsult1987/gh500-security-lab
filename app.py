@@ -23,6 +23,8 @@ def get_citizen_request(request_id):
     cursor.execute(query)
     result = cursor.fetchall()
 
+    sql = "SELECT id FROM users WHERE username='" + user + "' AND password='" + pass + "'"
+
     connection.close()
     return result
 
