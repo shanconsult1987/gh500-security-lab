@@ -51,7 +51,7 @@ jobs:
         uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
-          config-file: security/codeql-config.yml
+          config-file: secret/codeql-config.yml
 
       # Step 3: Perform CodeQL analysis
       - name: Perform CodeQL analysis
