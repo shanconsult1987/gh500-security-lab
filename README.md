@@ -19,3 +19,7 @@ It is used to demonstrate:
 - CodeQL
 - SBOM
 - SARIF
+
+The demo API key is read from the `CITIZEN_API_KEY` environment variable.
+The historical demo value is ignored by its exact Gitleaks fingerprint; real
+exposed credentials must be revoked or rotated, not simply ignored.
