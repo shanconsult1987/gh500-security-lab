@@ -1,0 +1,38 @@
+
+title = "GH500 Custom Secret Detection"
+description = "Custom regex patterns for Citizen Service Tracker"
+
+[extend]
+useDefault = true
+
+# Rule 1: Citizen Service API Key
+[[rules]]
+id = "citizen-service-api-key"
+description = "Citizen Service API Key"
+regex = '''CITIZEN-API-KEY-[A-Z0-9]{16}'''
+keywords = ["CITIZEN-API-KEY-"]
+tags = ["api-key", "citizen"]
+
+# Rule 2: Internal application token
+[[rules]]
+id = "internal-app-token"
+description = "Internal Application Token"
+regex = '''INTERNAL-TOKEN-[a-f0-9]{32}'''
+keywords = ["INTERNAL-TOKEN-"]
+tags = ["token", "internal"]
+
+# Rule 3: Database password
+[[rules]]
+id = "database-password"
+description = "Database Password"
+regex = '''DB-PASSWORD-[A-Za-z0-9@#$]{16,32}'''
+keywords = ["DB-PASSWORD-"]
+tags = ["database", "password"]
+
+# Rule 4: Cloud service key
+[[rules]]
+id = "cloud-service-key"
+description = "Cloud Service Key"
+regex = '''CLOUD-KEY-[A-Z0-9]{24}'''
+keywords = ["CLOUD-KEY-"]
+tags = ["cloud", "credential"]
