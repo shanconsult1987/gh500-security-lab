@@ -1,5 +1,5 @@
 
-import sqlite3
+import sqlite
 
 def get_citizen_request(request_id):
     connection = sqlite3.connect(":memory:")
